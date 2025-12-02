@@ -1,4 +1,34 @@
-## Hi there 👋
+
+# Well Hello! 👋
+
+I'm Valentine, a web, desktop and mobile software developer  based.
+(...did  you get it yet?)
+
+I build whatever comespush  to mind
+
+Usually its engine features, or Web Games, and the occasional Web App
+
+I've made a lot of things, but I'm most proud of [Caldro](https://github.com/Vachilla64/Caldro)
+I've been having so much fun offline I barely push, learning people don't know what you doun't show sadly
+
+
+## Tech Stack
+IThis is just for the record (*means I'm not 100% confidnet yet)
+- JS
+- C++*
+- Python
+- React / Vue*
+- CSS & Tailwind 
+- Firebase / Supabase 
+- React Native* / Electron
+- wdym  where is Hyper Text "Markup Language"?
+
+
+## Fun Facts
+-  I love Jesus
+ - I also make wonderful  music
+ - I once drove our school bus in reverse "slowly" into a wall (packed with kids, shattered glass, whooped ass,  the whole shabang)
+ - Rascal dose not dream of a Bunny Girl Senpai is my favourite anime by sentiment (Never Judge a Book by it's cover, or title) Frieren is amazing,though
 
 <!--
 **Vachilla64/Vachilla64** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
