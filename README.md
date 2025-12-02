@@ -1,6 +1,3 @@
-
-# Well Hello! 👋
-
 I'm Valentine, a web, desktop and mobile software developer  based.
 (...did  you get it yet?)
 
@@ -13,7 +10,7 @@ I've been having so much fun offline I barely push, learning people don't know w
 
 
 ## Tech Stack
-IThis is just for the record (*means I'm not 100% confidnet yet)
+IThis is just for the record (*means I'm not 100% confident yet)
 - JS
 - C++*
 - Python
