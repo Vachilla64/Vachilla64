@@ -8,6 +8,8 @@ Usually its engine features, or Web Games, and the occasional Web App
 I've made a lot of things, but I'm most proud of [Caldro](https://github.com/Vachilla64/Caldro)
 I've been having so much fun offline I barely push, learning people don't know what you doun't show sadly
 
+Currently working on Caldro, CampCorp and HyperTeams
+You can reach me thought the linked email
 
 ## Tech Stack
 IThis is just for the record (*means I'm not 100% confident yet)
