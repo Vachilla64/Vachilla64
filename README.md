@@ -1,5 +1,7 @@
-I'm Valentine, a web, desktop and mobile software developer  based.
+I'm Valentine, a web, desktop and mobile software developer based.
 (...did  you get it yet?)
+
+INFP here!
 
 I build whatever comes to mind
 
@@ -8,8 +10,8 @@ Usually its engine features, or Web Games, and the occasional Web App
 I've made a lot of things, but I'm really proud of [Caldro](https://github.com/Vachilla64/Caldro)
 I've been having so much fun locally though I barely push, learning people don't know what you doun't show sadly
 
-Currently working on Caldro, CampCorp and HyperTeams
-You can reach me thought the linked email
+Currently working on Caldro, Altheia, and Clare
+You can reach me thought the linked [email](alfredvachila@gmail.com)
 
 ## Tech Stack
 IThis is just for the record (*means I'm not 100% confident yet)
@@ -18,7 +20,8 @@ IThis is just for the record (*means I'm not 100% confident yet)
 - Python
 - React / Vue*
 - CSS & Tailwind 
-- Firebase / Supabase 
+- Firebase / Supabase
+- Tauri & Rust
 - React Native* / Electron
 - wdym  where is Hyper Text "Markup Language"?
 
