@@ -1,6 +1,8 @@
 I'm Valentine, a web, desktop and mobile software developer based.
 (...did  you get it yet?)
 
+[Portfolio Site](https://www.valfred.world)
+
 INFP here!
 
 I build whatever comes to mind
